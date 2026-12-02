@@ -1,7 +1,10 @@
 {
   "$schema": "../../schema/project.json",
   "title": "Dejós deth bòsc",
-  "detail": { "ca": "(Teatre, Teatre Estudi, 2024)", "en": "(Theater, Teatre Estudi, 2024)" },
+  "detail": {
+    "ca": "(Teatre, Teatre Estudi, 2024)",
+    "en": "(Theater, Teatre Estudi, 2024)"
+  },
   "caption": {
     "ca": [
       "*Dejós deth bòsc*, Teatre Estudi, 2024. Espai escènic i il·luminació.",
@@ -12,7 +15,15 @@
       "(Dir. Jordi Oriol / Text: Alberto Conejero / Sound design: Carles Pedragosa / with Hannah Bilsky and Montse Escolano)"
     ]
   },
-  "photos": ["1", "2", "3", "4", "5", "6", "7"],
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "text": {
     "ca": [
       "Una instal·lació es desplega en l’espai com un gran instrument musical. Els dos espais de la trama, la casa i el bosc, es desconstrueixen mútuament: els materials de la casa —bigues, portes, mobles, canonades— han estat desmembrats i suspesos en l’espai seguint el patró d’un bosc, que els intèrprets percuteixen i freguen, creant una composició musical en directe."

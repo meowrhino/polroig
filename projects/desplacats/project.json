@@ -1,7 +1,10 @@
 {
   "$schema": "../../schema/project.json",
   "title": "Desplaçats",
-  "label": { "ca": "Desplaçats - instal·lació", "en": "Desplaçats - instal·lació" },
+  "label": {
+    "ca": "Desplaçats - instal·lació",
+    "en": "Desplaçats - instal·lació"
+  },
   "detail": {
     "ca": "(Instal·lació, Museu Apel·les Fenosa, 2026)",
     "en": "(Installation, Museu Apel·les Fenosa, 2026)"
@@ -16,7 +19,22 @@
       "(Artist: Pol Roig / Curator: Nekane Aramburu)"
     ]
   },
-  "photos": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"],
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+  ],
   "text": {
     "ca": [
       "Mercè Rodoreda va confeccionar aquesta camisa per a Nicole Fenosa durant el seu exili a París, on cosia com a forma de supervivència. La camisa, conservada al museu, serveix de punt de partida a l’exposició que explora l’exili i la relació entre Rodoreda i els Fenosa.",

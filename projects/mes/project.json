@@ -1,7 +1,10 @@
 {
   "$schema": "../../schema/project.json",
   "title": "+++",
-  "detail": { "ca": "(Selecció adicional de projectes)", "en": "(Additional projects)" },
+  "detail": {
+    "ca": "(Selecció adicional de projectes)",
+    "en": "(Additional projects)"
+  },
   "captions": [
     {
       "from": "1",
@@ -24,5 +27,14 @@
       "en": "Lighting design for *¿Qué hace una chica como tú en un sitio como este?* by Ari Cardozo, Barcelona Producció grant at La Capella, 2023."
     }
   ],
-  "photos": ["1", "2", "3", "4", "5", "6", "7", "8"]
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ]
 }

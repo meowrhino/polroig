@@ -1,7 +1,10 @@
 {
   "$schema": "../../schema/project.json",
   "title": "Expulsió",
-  "detail": { "ca": "(Teatre, Sala Beckett, 2025)", "en": "(Theater, Sala Beckett, 2025)" },
+  "detail": {
+    "ca": "(Teatre, Sala Beckett, 2025)",
+    "en": "(Theater, Sala Beckett, 2025)"
+  },
   "caption": {
     "ca": [
       "*Expulsió*, Sala Beckett (Sala de Baix), 2025. Espai escènic.",
@@ -12,5 +15,14 @@
       "(Dir. Toni Casares / Text: Pau Miró / Light design: Mireia Sintes / Costume: Joana Martí / Lights artefacts construction: José Luís Salmerón)"
     ]
   },
-  "photos": ["1", "2", "3", "4", "5", "6", "7", "8"]
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ]
 }
